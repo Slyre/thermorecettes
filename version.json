@@ -1,25 +1,25 @@
 {
  "donnees": {
-  "version": 1,
+  "version": 2,
   "format": 1,
   "modele": "3c5a8fd4cc45cb8e-a1eafb54",
-  "recettes": 4148,
+  "recettes": 4253,
   "date": "2026-12-01",
   "fichiers": [
    {
     "nom": "recipes.json",
-    "sha256": "4324aa482a81c92f7eae8736e6b3acf991a9c8de5593bec38cd20c1f09003797",
-    "taille": 9829913
+    "sha256": "5f31f9ea4c073d6bb32cb96798c857c45974510e134035051f2ce77cfcef4f1e",
+    "taille": 10881237
    },
    {
     "nom": "terms.json",
-    "sha256": "f63b5e1053e3ac53b47e96ae7b2a0f66def77cd3be618cd2c20dfdcb2c052edd",
-    "taille": 25566
+    "sha256": "0e126175a7b3d43c19e2c638f010aa02b87883e447b94f4e85c04531fdffdecc",
+    "taille": 28502
    },
    {
     "nom": "embeddings.bin",
-    "sha256": "cd9f943047d562a82c42e35d27d883b295378f2a4aa6072eb8b6d8df60540168",
-    "taille": 6371328
+    "sha256": "cbeae0fb71d6bfe9db60509c0966e2247e2e574316d7b1e7a66afa0a0b957e9d",
+    "taille": 6532608
    },
    {
     "nom": "photos/almond_milk.webp",
@@ -333,8 +333,8 @@
    },
    {
     "nom": "photos/index.json",
-    "sha256": "fc92e4347e98774ec0375de46e8013423657a547da26b94b8fa6e18b759ba5bb",
-    "taille": 265534
+    "sha256": "677b43b3a8c3fe9e1958f862046c80480c2ba28a24bdf015e7b53eea84c6381f",
+    "taille": 256546
    },
    {
     "nom": "photos/jerusalem_artichoke_soup.webp",
@@ -769,11 +769,11 @@
   ]
  },
  "app": {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apk": "ThermoRecettes.apk",
-  "sha256": "572591048b34a490e8e4ed79f35b8b8ac83fbcf759c947373d5fbe976f93170a",
-  "taille": 60282171,
-  "notes": "Mises à jour automatiques des recettes."
+  "sha256": "c6e4bb71af94fe354c8d2760c3bc974d8dfc386b62ef64aecf87b4647a37588f",
+  "taille": 60515759,
+  "notes": "Version 1.3 : 3 recettes algériennes de plus (mloukhia, zlabia, mlawi), 43 classiques de la pâtisserie française, recettes corrigées après relecture (bol moins rempli, eau du Varoma, allergènes), recherche améliorée, avis en fin de recette."
  }
 }

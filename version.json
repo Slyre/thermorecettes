@@ -1,0 +1,779 @@
+{
+ "donnees": {
+  "version": 1,
+  "format": 1,
+  "modele": "3c5a8fd4cc45cb8e-a1eafb54",
+  "recettes": 4148,
+  "date": "2026-12-01",
+  "fichiers": [
+   {
+    "nom": "recipes.json",
+    "sha256": "4324aa482a81c92f7eae8736e6b3acf991a9c8de5593bec38cd20c1f09003797",
+    "taille": 9829913
+   },
+   {
+    "nom": "terms.json",
+    "sha256": "f63b5e1053e3ac53b47e96ae7b2a0f66def77cd3be618cd2c20dfdcb2c052edd",
+    "taille": 25566
+   },
+   {
+    "nom": "embeddings.bin",
+    "sha256": "cd9f943047d562a82c42e35d27d883b295378f2a4aa6072eb8b6d8df60540168",
+    "taille": 6371328
+   },
+   {
+    "nom": "photos/almond_milk.webp",
+    "sha256": "7d3cb9ec4ea159d6a0effc706ee61b70ada6d8280faa4c072f3d90f8cd759209",
+    "taille": 7802
+   },
+   {
+    "nom": "photos/aloo_gobi.webp",
+    "sha256": "2dfeaec981b6b5087e5b13952d8b8b9bc6f718f30db49b69a4e23647c3e97b9a",
+    "taille": 11362
+   },
+   {
+    "nom": "photos/apple_crumble.webp",
+    "sha256": "01cce0b88845482d7e337550b22a447ca1759c356c48bd6f55e9e2d53f17b63b",
+    "taille": 22804
+   },
+   {
+    "nom": "photos/apple_smoothie.webp",
+    "sha256": "dec56c6afe624bd912ef8732accaff5a6702f818d2f61bfe8ce54eacbcb42d5d",
+    "taille": 25960
+   },
+   {
+    "nom": "photos/applesauce.webp",
+    "sha256": "d2d3fd7c44a0d985b8a1161108b4b7a82b48214dbcecadf61baa65123a3b5815",
+    "taille": 52088
+   },
+   {
+    "nom": "photos/asparagus_soup.webp",
+    "sha256": "362026e14bb2a4f60cfa0cf4afb5630737f51ce6a8d7014ac3b7429f4435b7dd",
+    "taille": 29462
+   },
+   {
+    "nom": "photos/baba_ganoush.webp",
+    "sha256": "a2c37d657854e81036da17e3b667b29f2d896c302b18d482ef1b791f30babe85",
+    "taille": 25434
+   },
+   {
+    "nom": "photos/basmati_rice.webp",
+    "sha256": "ce9b3c154f5f031327516023a856c2ef1225e4019e84bf163e092597fdb61c47",
+    "taille": 56910
+   },
+   {
+    "nom": "photos/beef_meatballs.webp",
+    "sha256": "2167f1967b562c4cca8c717548d8331eed0b0723feea66ecd6ad61648d258ad3",
+    "taille": 53570
+   },
+   {
+    "nom": "photos/beef_stew.webp",
+    "sha256": "a6c7862df1de5a139b92156dcb96745053aaf858c1eca6d49272e24498a6a5f1",
+    "taille": 44422
+   },
+   {
+    "nom": "photos/beetroot_soup.webp",
+    "sha256": "13f107ee24f31b26c28d93212f855d8af962155437f8d17117b25dc472eaf104",
+    "taille": 22952
+   },
+   {
+    "nom": "photos/bell_pepper_soup.webp",
+    "sha256": "29a53fe0f613b8f2e93246a8babeed6acf9ac72a3ffabac98fedfe323d5e652b",
+    "taille": 25248
+   },
+   {
+    "nom": "photos/blueberry_smoothie.webp",
+    "sha256": "2ba9d79eb47c9eee1ab3b01bbcb81d2c1244675cf3ed113fff1d67dd2c6e3475",
+    "taille": 13236
+   },
+   {
+    "nom": "photos/broccoli_soup.webp",
+    "sha256": "d9eb4025afd0b40e5da60578b5dc5062dd65c134af2dea9da0dd04df495e1e68",
+    "taille": 14384
+   },
+   {
+    "nom": "photos/brownies.webp",
+    "sha256": "2f6dccd7d8db3e6c0d957087d78afe6ad30da62eae8aa274aafb819bf104b870",
+    "taille": 26702
+   },
+   {
+    "nom": "photos/buckwheat_galette.webp",
+    "sha256": "756439066d4865700999c0a3994af41d91372c111fdc922b61c0c50bedc29519",
+    "taille": 30114
+   },
+   {
+    "nom": "photos/bulgogi.webp",
+    "sha256": "56a2282aa7eb6387b589515a468e3ff110d7ba3c0bf140e4ac3cba46afe96ab9",
+    "taille": 54860
+   },
+   {
+    "nom": "photos/carrot_soup.webp",
+    "sha256": "475535fd7ac82fb6ce579c5be7e97b2b6cb04a49a6eadda722af88d686a8259a",
+    "taille": 9412
+   },
+   {
+    "nom": "photos/cauliflower_soup.webp",
+    "sha256": "a2dd96506214bed5555b02a2c11611c0382ad39fd8fe63550cd2081a6c5a37da",
+    "taille": 29590
+   },
+   {
+    "nom": "photos/celeriac_soup.webp",
+    "sha256": "9e6d5d122add81abe2b3c92a17fb6328e499160ed329200730b18dd97ef5497d",
+    "taille": 17694
+   },
+   {
+    "nom": "photos/chai_latte.webp",
+    "sha256": "1ff71ddd10f1407adaf877eaf229fd94465f5ebd0db4a9302bce541c985e5935",
+    "taille": 58216
+   },
+   {
+    "nom": "photos/cheesecake.webp",
+    "sha256": "22212fb7fbfc89b7742fc7041214a0d99b4a8128be4f50c03eca8e21a2654f62",
+    "taille": 36862
+   },
+   {
+    "nom": "photos/cherry_clafoutis.webp",
+    "sha256": "edd8e9e4899a1c75b3d67152f953eaba7d8384e7d5ed8998c8d2fa52af152356",
+    "taille": 68654
+   },
+   {
+    "nom": "photos/chestnut_soup.webp",
+    "sha256": "e3eeeb136c740e105688c8591b328e6f2254ff3c42a9bd5f5f12c19e286f8113",
+    "taille": 6746
+   },
+   {
+    "nom": "photos/chicken_curry.webp",
+    "sha256": "4326be2acba2721f82b7681bd543cd4edfa964676082c383764a94a1fb407b8c",
+    "taille": 65124
+   },
+   {
+    "nom": "photos/chicken_risotto.webp",
+    "sha256": "7fe8ff62bf7663a103ff5fc949e087803b57611b1ebbbfe6e064641140932160",
+    "taille": 49592
+   },
+   {
+    "nom": "photos/chicken_salad.webp",
+    "sha256": "39d0d8a11d2e22cbdc9acc7e94f3e31a0f19dfce7fdfcf8c065806df87b68f56",
+    "taille": 44554
+   },
+   {
+    "nom": "photos/chicken_stew.webp",
+    "sha256": "95fbeb7622c9e99ea6719ab9a4d5ceb6623d3f3ef965745c9e9137d2c30d7335",
+    "taille": 36992
+   },
+   {
+    "nom": "photos/chicken_tagine.webp",
+    "sha256": "32337707b0bf71ab89054f08ff440b5920d929e4eb0abafd92c64da2031ba11a",
+    "taille": 71806
+   },
+   {
+    "nom": "photos/chickpea_curry.webp",
+    "sha256": "852727988818487280792778902a958f59b0bfa5a085a87e27da2566f428d2b9",
+    "taille": 28154
+   },
+   {
+    "nom": "photos/chili_sin_carne.webp",
+    "sha256": "65b2b90dceff19cc0b07f33562305b909decd563879fd27012c3ce4446fb752f",
+    "taille": 66550
+   },
+   {
+    "nom": "photos/chocolate_cake.webp",
+    "sha256": "31f947c31d7dbd6c5b4fb892b01ad578d24c14562e7f1c07fcd7bcda6d027abe",
+    "taille": 12268
+   },
+   {
+    "nom": "photos/chocolate_chip_cookies.webp",
+    "sha256": "8daf446b36b72a96a54b9f56bbe296b99fcdea731b358be63d011adf7c452c84",
+    "taille": 37672
+   },
+   {
+    "nom": "photos/chocolate_cookies.webp",
+    "sha256": "34839b0fecd68f558f8a6f4ad5cbeb1c987848505124e5dac4acb85377f58c7e",
+    "taille": 51444
+   },
+   {
+    "nom": "photos/chocolate_fondant_cake.webp",
+    "sha256": "69bc898bfc7941b3b195b5c3f94ff3cc6328f164c854883f220051b66208a721",
+    "taille": 57028
+   },
+   {
+    "nom": "photos/chocolate_mousse.webp",
+    "sha256": "b08dcd18ef9a6c9766b98aa2e465355bc5de0c68937128453fecaff3e3639a16",
+    "taille": 18748
+   },
+   {
+    "nom": "photos/chocolate_muffins.webp",
+    "sha256": "569a2c1068bf0ce8364da9ccb9442a9f34ff68aaf66d4795724daede0e65dc0e",
+    "taille": 21842
+   },
+   {
+    "nom": "photos/choux_pastry.webp",
+    "sha256": "a25c2ccd4236f13ea943200f94c26956918741e9689469ee4a1af972ea4c23ee",
+    "taille": 7866
+   },
+   {
+    "nom": "photos/coconut_curry.webp",
+    "sha256": "38ae78e2768327f9ee93dff31d2fbc295742c7f88ae3d7de73a4f0ba69d42531",
+    "taille": 64198
+   },
+   {
+    "nom": "photos/corn_soup.webp",
+    "sha256": "e63e5ec55babc1ad45487a099f473c0f97aeedc5ab70880fccf74282da1949c4",
+    "taille": 12870
+   },
+   {
+    "nom": "photos/couscous.webp",
+    "sha256": "6559bb8663e2328a31c0c878678aafc38fa7a3e55fec72e3d56b794fbbc450ba",
+    "taille": 13000
+   },
+   {
+    "nom": "photos/creme_anglaise.webp",
+    "sha256": "a17d0905a760c5d0869cbd9c1266d6bdae5c7bf0149aef67d086217f2dca63e7",
+    "taille": 25974
+   },
+   {
+    "nom": "photos/crepes.webp",
+    "sha256": "19c8619759b1043e2ecd78f986e17e3ebc7b56f4181d4900259c379affad8a7d",
+    "taille": 61516
+   },
+   {
+    "nom": "photos/custard_flan.webp",
+    "sha256": "ea844fb04951dc3d8d17305d7354060d202f20d5d8a4cd7af311672d9c04969c",
+    "taille": 14726
+   },
+   {
+    "nom": "photos/eggplant_soup.webp",
+    "sha256": "9857fe5c74041bdaeecbcd9f70d55c73b2c412d7ce3bb4f04d8ad89872af0231",
+    "taille": 23426
+   },
+   {
+    "nom": "photos/fennel_soup.webp",
+    "sha256": "00043a484906d1d2696bb5abdd597734d98b36d54096c9445c97ce9c41dee989",
+    "taille": 57652
+   },
+   {
+    "nom": "photos/financier_cakes.webp",
+    "sha256": "16298acaa69b99874d8a4f9979d82935a9a0748082e03c76671aff617fe98cc2",
+    "taille": 22156
+   },
+   {
+    "nom": "photos/focaccia.webp",
+    "sha256": "3ecc0517d9b2b6058c2b686a13610d5711a927b7f5234e3ba888926ef8ad13b5",
+    "taille": 33696
+   },
+   {
+    "nom": "photos/fried_rice.webp",
+    "sha256": "e3c52e1264310b04760852cc77ddd8c8b6dba99dca53aea35862f8759abca6bb",
+    "taille": 31528
+   },
+   {
+    "nom": "photos/fruit_smoothie.webp",
+    "sha256": "ad0175cedccc1ddfac277645878ecf639be011d27387a4d2561d0b95532183f5",
+    "taille": 13288
+   },
+   {
+    "nom": "photos/fruit_tart.webp",
+    "sha256": "b7c50b46f012b4780c9eb030a21514792ad8baec5e8569ccbab6584657eca2b0",
+    "taille": 58516
+   },
+   {
+    "nom": "photos/gazpacho.webp",
+    "sha256": "3deb6f998817327fedebfe79d45b6a818819f854b100398784bd8e4c0cf2504a",
+    "taille": 11410
+   },
+   {
+    "nom": "photos/granola.webp",
+    "sha256": "76b7c48a446de2a3d9064091e1b0e0cfcc700242705b43454d06ba69e03d5ae5",
+    "taille": 22334
+   },
+   {
+    "nom": "photos/grated_carrot_salad.webp",
+    "sha256": "dc4a2a680ed37e30dfbf8c509eba0eb085692f660a68439a82df90866f6747cf",
+    "taille": 18742
+   },
+   {
+    "nom": "photos/gratin_dauphinois.webp",
+    "sha256": "5fe9e6b856f3030874e6b4d10b2199f619e05765a012afdfcd66c62208f2ef88",
+    "taille": 67184
+   },
+   {
+    "nom": "photos/green_bean_soup.webp",
+    "sha256": "02d67a7267357c1986847a15862ac8c62efe52a7ae7c51cf4a0d3ec654a67052",
+    "taille": 26968
+   },
+   {
+    "nom": "photos/green_pea_soup.webp",
+    "sha256": "3f92173bd25dbaf8028f0ea7823610d435e624a11d37b2cf5a2b0b22c26f5f7f",
+    "taille": 38054
+   },
+   {
+    "nom": "photos/guacamole.webp",
+    "sha256": "6c1f89396c550526e2c612c6c4ace45f606b7dfe935fcc24fe875f5497c53913",
+    "taille": 25148
+   },
+   {
+    "nom": "photos/hollandaise_sauce.webp",
+    "sha256": "a17c0f8e4f1421b3e6269d1628f2b53cbb1bb69293e4cc75c0f4f4cde96d8959",
+    "taille": 27394
+   },
+   {
+    "nom": "photos/homemade_bread_loaf.webp",
+    "sha256": "bd8c37911e07678bc5061680b325c4c24c43d1ec7990a03edd3bf7dbb79fce37",
+    "taille": 42692
+   },
+   {
+    "nom": "photos/homemade_jam.webp",
+    "sha256": "f622d517678975207f3a527fd0d3f51a34cb9da721ed9b9b9d2d35c8bad9aacf",
+    "taille": 20062
+   },
+   {
+    "nom": "photos/hummus.webp",
+    "sha256": "0dbfaacc43b247f06aba5da8000c20ab63ae97ce141ab1c65e154bb43beb86be",
+    "taille": 42226
+   },
+   {
+    "nom": "photos/index.json",
+    "sha256": "fc92e4347e98774ec0375de46e8013423657a547da26b94b8fa6e18b759ba5bb",
+    "taille": 265534
+   },
+   {
+    "nom": "photos/jerusalem_artichoke_soup.webp",
+    "sha256": "ba8a1356b90d848aa6ecf99c742a843b85c712326f10286c379f81f354c51e4d",
+    "taille": 6228
+   },
+   {
+    "nom": "photos/kung_pao_chicken.webp",
+    "sha256": "603ef655485969addd49238985b1610c0d2cb3cf16c1b25c47befb7f59cf3bf8",
+    "taille": 32724
+   },
+   {
+    "nom": "photos/lamb_curry.webp",
+    "sha256": "3a9f97056350c7ef1074518f7e3f57a63bf9b72a329cc3d173f44a8104e6bd11",
+    "taille": 37868
+   },
+   {
+    "nom": "photos/lamb_stew.webp",
+    "sha256": "ec5d523c30df84dd13ba9c30af7b85821e6342dc56222d2beef14e8be742eef5",
+    "taille": 66562
+   },
+   {
+    "nom": "photos/lasagna.webp",
+    "sha256": "b53e01c6a9c72c0fe3836d756b8bfb159e171d274d3c23880c0cd0c42c53d38c",
+    "taille": 76324
+   },
+   {
+    "nom": "photos/leek_soup.webp",
+    "sha256": "e6856a4b3b124a35c902c488d969f3c3e8e6ade3b5d512922a838c0542b2d858",
+    "taille": 19398
+   },
+   {
+    "nom": "photos/lemon_pasta.webp",
+    "sha256": "b9b952adc51ff0bf01fd65e1054b7f8deef4a22646684c48bc8344d1508ffbd0",
+    "taille": 27338
+   },
+   {
+    "nom": "photos/lemonade.webp",
+    "sha256": "df7018a5560c38c80b9d8c857db38000662135487be13c49ca2a41fc2212d07a",
+    "taille": 12028
+   },
+   {
+    "nom": "photos/lentil_stew.webp",
+    "sha256": "3c8a171fd97157fa0cf4a3c0354f9216cd383f18954e5b5d1d5e6e3113ce8db1",
+    "taille": 41870
+   },
+   {
+    "nom": "photos/madeleines.webp",
+    "sha256": "5efcc9975cc262c3ea88ddb04449e02dd72b999aaf3aa3b7e48931cdde10b110",
+    "taille": 43260
+   },
+   {
+    "nom": "photos/mango_smoothie.webp",
+    "sha256": "73ebfb06431d725c4bf2eb79ffb0a095d1771e60da3b614d2ba4da6f92f2002e",
+    "taille": 7542
+   },
+   {
+    "nom": "photos/mango_sorbet.webp",
+    "sha256": "2be7e8a1fb8753a08cf4804fdfe45083fbd6b1b06d883d6e8147d407b50c5574",
+    "taille": 38632
+   },
+   {
+    "nom": "photos/marble_loaf_cake.webp",
+    "sha256": "766b4ddb1c3fedd4b91ab87429ac8140ce45f8a7ce095da2d895a5b3cedc784f",
+    "taille": 48046
+   },
+   {
+    "nom": "photos/mashed_broccoli.webp",
+    "sha256": "cb806069bb89654611706e67bd11b08887b87a37ff8f4ca08dc02152e5404d24",
+    "taille": 34624
+   },
+   {
+    "nom": "photos/mashed_carrot.webp",
+    "sha256": "5b4d3a1e8ee0668c4230f7ef998fe9c709856f92105092bc144641a4f11260dd",
+    "taille": 31030
+   },
+   {
+    "nom": "photos/mashed_cauliflower.webp",
+    "sha256": "c7f982e119261aa95b0b26c2fe2f5bd3038c2fd985a5eea357bcda0346ccf09e",
+    "taille": 14172
+   },
+   {
+    "nom": "photos/mashed_parsnip.webp",
+    "sha256": "022cda6bb1f82730b30602b2cde87d0cec6248b6d4bd68764cb3423d0ad9b1fd",
+    "taille": 39560
+   },
+   {
+    "nom": "photos/mashed_potato.webp",
+    "sha256": "0907bc6423c1d0b29e86d6c0293b0047b5ac8fdf83942369b0f76ce39883c151",
+    "taille": 38624
+   },
+   {
+    "nom": "photos/mashed_pumpkin.webp",
+    "sha256": "3cbf0ad1d08883d1700b5d7dfda9b7d97ca2093ec4f166b6c008248fd87e4498",
+    "taille": 19160
+   },
+   {
+    "nom": "photos/mashed_sweet_potato.webp",
+    "sha256": "03edb92dd569ea501528768b812210f8919bf59d7f7eeb7128a47126a9f3c994",
+    "taille": 30230
+   },
+   {
+    "nom": "photos/mayonnaise.webp",
+    "sha256": "e182987e7d02ab599649fcaa924ac2c0af19118e6e9c4acb8c9d8dd7724bfc2f",
+    "taille": 23466
+   },
+   {
+    "nom": "photos/meatballs.webp",
+    "sha256": "63cbb6d4a86a2ddda6a30df93e3db31888d5fa1f5ac9ba9256a0801c5781d7b5",
+    "taille": 72074
+   },
+   {
+    "nom": "photos/minestrone.webp",
+    "sha256": "03e6392966ec7299be130cf173c5fdec80ccf96d37a59fb61965b7c4aa2b1810",
+    "taille": 29326
+   },
+   {
+    "nom": "photos/mixed_salad.webp",
+    "sha256": "9c10d18804039e2be11d5832fe82fb754330c98cfcffd5e4445bd22541ce91b3",
+    "taille": 45316
+   },
+   {
+    "nom": "photos/muffins.webp",
+    "sha256": "96adf26c8e83f026e9ec6250a2202e3e7a7d7a6ce183c44eed39ed2f8f3ac6ac",
+    "taille": 16322
+   },
+   {
+    "nom": "photos/mushroom_pasta.webp",
+    "sha256": "7777fbba46b62b36302f424cd3ec1788f9a738285feff0b225cdadd9427cd505",
+    "taille": 53188
+   },
+   {
+    "nom": "photos/mushroom_soup.webp",
+    "sha256": "897162129f499346e26038144af2b8867e2f577bbbc2e2f968d24410ff3251d7",
+    "taille": 24156
+   },
+   {
+    "nom": "photos/panna_cotta.webp",
+    "sha256": "84a8d87c3c7662c0960753e9ca70d1827f7fb2aa8a53b946c5747984c3b050de",
+    "taille": 16500
+   },
+   {
+    "nom": "photos/parsnip_soup.webp",
+    "sha256": "af8b10b3f94fe7a90d0beb49b5c3628afdcc1c8837e24d0a3e20e6e749f6d1bb",
+    "taille": 22228
+   },
+   {
+    "nom": "photos/pasta_dish.webp",
+    "sha256": "c4daf326165536c3990c261d653e60f2abafb5b51ae238c8819541afe0d6b709",
+    "taille": 51400
+   },
+   {
+    "nom": "photos/pastry_cream.webp",
+    "sha256": "101bae575eb0f667d56b512ee0c015f32aa4623eb142198246288fa10d4e7c78",
+    "taille": 24222
+   },
+   {
+    "nom": "photos/peach_compote.webp",
+    "sha256": "c947c74ca3bc843575eadfdc79fb1f56e3753fc682b1177745b4ac529a900743",
+    "taille": 44974
+   },
+   {
+    "nom": "photos/pear_smoothie.webp",
+    "sha256": "74bb1b847c78fc5d2c02ed814c808b594a6bcc770b9eabfa17a55e830fa661f9",
+    "taille": 11468
+   },
+   {
+    "nom": "photos/pesto.webp",
+    "sha256": "4e00ec6a7860522e54a13c5da9eea1cf3295432bfd1ee1bb0f082212da59c01f",
+    "taille": 103832
+   },
+   {
+    "nom": "photos/pie_dough.webp",
+    "sha256": "22c3aeca38cf3bb33ecc9301f6b88d501c76fad60557d4eff49445fc0ddd3560",
+    "taille": 56384
+   },
+   {
+    "nom": "photos/pineapple_smoothie.webp",
+    "sha256": "d14455a9db939c8e5f438c36a34b2968a253080b402ed6f02aad16502570c3bd",
+    "taille": 24172
+   },
+   {
+    "nom": "photos/pizza_margherita.webp",
+    "sha256": "dd7fc3829b9829b3d20ae28c863b1b7c6dee5fd8465bc449e242abe269dab047",
+    "taille": 52822
+   },
+   {
+    "nom": "photos/poached_pears.webp",
+    "sha256": "e73706ccd34af4d27c13802dd7ecff665b22ecbfed796f6e2e47044e27d336a0",
+    "taille": 21854
+   },
+   {
+    "nom": "photos/pound_cake.webp",
+    "sha256": "66c83ce12058b4367506cf7bd67d056bc668c593df5bc4f7429b025afd5aac62",
+    "taille": 29804
+   },
+   {
+    "nom": "photos/pumpkin_risotto.webp",
+    "sha256": "f750c46850b0ca29c253940f02f29e393d61f690aca0818426e18a89f8cdc8a9",
+    "taille": 28692
+   },
+   {
+    "nom": "photos/pumpkin_soup.webp",
+    "sha256": "b0555f2d745ac23875f533036a51e5a809253e7649ad62cad69d3c7c8ecd3ab9",
+    "taille": 21982
+   },
+   {
+    "nom": "photos/quiche.webp",
+    "sha256": "ed31780ba6e0abfbe002307ac38f16ede51d8a4617bcb86a7c9a2e619357cafe",
+    "taille": 64110
+   },
+   {
+    "nom": "photos/raspberry_smoothie.webp",
+    "sha256": "f11193e9fcd230a499305cde2927886045dac5eeccce904fdbc1bada1356ba5a",
+    "taille": 18032
+   },
+   {
+    "nom": "photos/ratatouille.webp",
+    "sha256": "ad85cd995096099601c187063910c07bdbc4f62fcf658a8b2c390bf95f180aa5",
+    "taille": 47570
+   },
+   {
+    "nom": "photos/red_lentil_dal.webp",
+    "sha256": "44ee2f65e1bd037999de6597f4905724e65f06a4a9fb31892f4facc6e9f8289d",
+    "taille": 13844
+   },
+   {
+    "nom": "photos/red_lentil_soup.webp",
+    "sha256": "1258ab749103d8d3b20590eabd31f8dc283c4e6550132f6d544ce36d83ba8823",
+    "taille": 32292
+   },
+   {
+    "nom": "photos/rice_pilaf.webp",
+    "sha256": "f30ea1a64aac8a8ed02cc3287b08f917f904153c8c5327ce9c5ca5abae260284",
+    "taille": 62546
+   },
+   {
+    "nom": "photos/rice_pudding.webp",
+    "sha256": "c504434be06beb6bf56ba5bde7e45eabf24de1f35bd5b472ef66118c7607df7c",
+    "taille": 25850
+   },
+   {
+    "nom": "photos/risotto.webp",
+    "sha256": "368447d201d890090f7107cbe20e64dec34da3f3ec0e25bb3ba2439817f63c36",
+    "taille": 32074
+   },
+   {
+    "nom": "photos/savory_loaf_cake.webp",
+    "sha256": "3f0601c2c6dc2945b2fcfaf0b52c95139c0ad01a5c3cd3a8a3584a96350125e6",
+    "taille": 45638
+   },
+   {
+    "nom": "photos/scrambled_eggs.webp",
+    "sha256": "3374d258dddb765aabc2698c062fefec83187bc3ab4ded0d8cd4e974e98ae8af",
+    "taille": 29836
+   },
+   {
+    "nom": "photos/shepherd_s_pie.webp",
+    "sha256": "7ca6158fba26ec9fe1aa7c76662bbc9caf9a423946c8b3233e08bb15c51ad304",
+    "taille": 56288
+   },
+   {
+    "nom": "photos/shortbread_cookies.webp",
+    "sha256": "879be475670a813b14d0c6bf4367492b182f1d86a0831ee2d4bdfa3faa9e6951",
+    "taille": 7680
+   },
+   {
+    "nom": "photos/shrimp_curry.webp",
+    "sha256": "179cf579b99a0a4e8db7199af3363a83cfae5ed905370be9c371ec9623229037",
+    "taille": 33928
+   },
+   {
+    "nom": "photos/sorbet.webp",
+    "sha256": "2b5fb3a933267daad07bf15aec01c49244f5cc7e30370030ebc5c0777f8ed4e3",
+    "taille": 7232
+   },
+   {
+    "nom": "photos/spinach_soup.webp",
+    "sha256": "cabde5a8a4333ddf540e4a845590867abd03caaaba6a24bb3b69ab572fa7df70",
+    "taille": 51154
+   },
+   {
+    "nom": "photos/split_pea_soup.webp",
+    "sha256": "e72d2027e14743ad389b6b0f54fb66210138d1d46cd2c61128a11c09d882b7c3",
+    "taille": 17418
+   },
+   {
+    "nom": "photos/sponge_cake.webp",
+    "sha256": "ce9e92b5512bc83cbea07eef0646240440875891741eae07c3745d3ba00b55ef",
+    "taille": 49246
+   },
+   {
+    "nom": "photos/steamed_chicken_with_vegetables.webp",
+    "sha256": "7c677e0f5f4f1795cc4e068e95ca01206c0aa2b78636278575d3ecd080063bbd",
+    "taille": 53298
+   },
+   {
+    "nom": "photos/steamed_cod_with_vegetables.webp",
+    "sha256": "4c5abfd70421886a70b8f008943d6d4f7c053f79212477c48bfe115ccb4275bd",
+    "taille": 55850
+   },
+   {
+    "nom": "photos/steamed_salmon_with_vegetables.webp",
+    "sha256": "406c03229e8294080120c1f26d2de7a8597097de9203d4d0e04f570d52bfc34c",
+    "taille": 31436
+   },
+   {
+    "nom": "photos/steamed_shrimp_with_vegetables.webp",
+    "sha256": "5710711d545c962c057ea1a0dab7031615f96d3b6a3d3d18ee9d915eebd2026b",
+    "taille": 21712
+   },
+   {
+    "nom": "photos/steamed_vegetables.webp",
+    "sha256": "daca0b39314d00d14e0f70367b4735f402eda8ae4542b7c409e05a5deba25719",
+    "taille": 47032
+   },
+   {
+    "nom": "photos/stir_fried_noodles.webp",
+    "sha256": "280aaaa70923c5db7e5be5f494de3b09809d19ab8573c9fb81b402e84c9bc585",
+    "taille": 38910
+   },
+   {
+    "nom": "photos/stir_fry.webp",
+    "sha256": "1214e46f6dfed743ae936d5bb40d21b4cd2da1953c718a5b33c259225c4918d2",
+    "taille": 47324
+   },
+   {
+    "nom": "photos/strawberry_smoothie.webp",
+    "sha256": "ac74ee9188b8a3be8fb6bfc3a46714811c31c666c29ff59555f354da47c28548",
+    "taille": 10398
+   },
+   {
+    "nom": "photos/sweet_potato_soup.webp",
+    "sha256": "53087c3b7edb58aa70a769464d696a964423a17369795b63a78c2dd8a0ab3784",
+    "taille": 29642
+   },
+   {
+    "nom": "photos/tabbouleh_salad.webp",
+    "sha256": "e8b6a8b1f3068b07c5a5ecb98b2ef6f69a1c13687a2dd64a44351ed2df07a381",
+    "taille": 36102
+   },
+   {
+    "nom": "photos/teriyaki_chicken.webp",
+    "sha256": "ff27f7f126ba600645c397b9afad19e5a16e3f037a325a42e575352e7a338cf5",
+    "taille": 59778
+   },
+   {
+    "nom": "photos/thai_red_curry.webp",
+    "sha256": "ed2d066e72966474f2bba0d67d1595c06dc4a5b270650d5271fc4c179a156fec",
+    "taille": 39366
+   },
+   {
+    "nom": "photos/thai_soup.webp",
+    "sha256": "5990deaeae88159275a18c3b3327dea433840bb6cb8b64217344410d82de20c8",
+    "taille": 29968
+   },
+   {
+    "nom": "photos/tiramisu.webp",
+    "sha256": "a78cd045c7ec90925aaec9e6a2cd3c6144b12a36722f3280cb7558ed53b7432d",
+    "taille": 53606
+   },
+   {
+    "nom": "photos/tomato_pasta.webp",
+    "sha256": "d85acf9e9ebd5d7a29f103fab0d8e8ea3aab6a10c9bd3a1b4424469525769130",
+    "taille": 55196
+   },
+   {
+    "nom": "photos/tomato_sauce.webp",
+    "sha256": "e371869594a69bac8637899e75883e149cff3050b06616e465c1e9146d4b31a7",
+    "taille": 22462
+   },
+   {
+    "nom": "photos/tomato_soup.webp",
+    "sha256": "82029286d3b00823189c460adb2085e3fa8064ea847bfd01cb8524b27f4131a5",
+    "taille": 24028
+   },
+   {
+    "nom": "photos/turkey_stew.webp",
+    "sha256": "577af88a58dd791be5a74b5879b64fc2ee6a40a3014e6187c139e4949938770e",
+    "taille": 16774
+   },
+   {
+    "nom": "photos/turnip_soup.webp",
+    "sha256": "8c12a45c43650f1b06970f4ca385f6b3d6ec0ae6c6de458e665086cef53a2c02",
+    "taille": 44554
+   },
+   {
+    "nom": "photos/vanilla_pudding.webp",
+    "sha256": "0057f12aa3bc2c4f038691e7c4f063ef6cfc1a86dc1df63139b87d7416ca51df",
+    "taille": 20724
+   },
+   {
+    "nom": "photos/veal_stew.webp",
+    "sha256": "d7313687d78aa7436220de34a055dbb37dc130b324598090a0aee5861c95e1a4",
+    "taille": 17038
+   },
+   {
+    "nom": "photos/vegetable_curry.webp",
+    "sha256": "71f58c273baf302b50ea67749e58fa346d1d744a3ae611de4c863df66b5fd6e8",
+    "taille": 42826
+   },
+   {
+    "nom": "photos/vegetable_flan.webp",
+    "sha256": "0561114fd51a9e0d4d4e3d0da1cccb7bd99b548605555bf34ec2960587acf997",
+    "taille": 63974
+   },
+   {
+    "nom": "photos/vegetable_puree_baby_food.webp",
+    "sha256": "0e68b63f987b1a14bbe1f19c0d2a5cc9606b9bd1fec7288221a41b721f5292df",
+    "taille": 11896
+   },
+   {
+    "nom": "photos/waffles.webp",
+    "sha256": "7bef016e02401b2e6a4c4a8e9a6ffa7a8980f276994ec9aa393e5bd51aff82cb",
+    "taille": 25130
+   },
+   {
+    "nom": "photos/watercress_soup.webp",
+    "sha256": "e532eab759836bba1bbd06aba8f965c0ccf52dd45c5a80631d50e2a2e10ce2f5",
+    "taille": 31720
+   },
+   {
+    "nom": "photos/yogurt_cake.webp",
+    "sha256": "9e6476fcfea931f2f6b1d3e6de6afa778509ee52e906dec74db1969900fa36d3",
+    "taille": 33824
+   },
+   {
+    "nom": "photos/zucchini_soup.webp",
+    "sha256": "d7b1a4418e9861920482320d692b138f0512890dbd9e60c43dd5cc00856821ec",
+    "taille": 28324
+   }
+  ]
+ },
+ "app": {
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "ThermoRecettes.apk",
+  "sha256": "572591048b34a490e8e4ed79f35b8b8ac83fbcf759c947373d5fbe976f93170a",
+  "taille": 60282171,
+  "notes": "Mises à jour automatiques des recettes."
+ }
+}
